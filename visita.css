@@ -1,0 +1,123 @@
+h1{
+    height: 900px;
+    width: 90%;
+    font-size: 140px;
+    color: rgb(255, 255, 255);
+    font-family: "Bitcount Grid Single Ink", system-ui;
+   font-optical-sizing: auto;
+   font-weight: 350;
+   font-style: normal;
+   font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0,
+    "SZP1" 0,
+    "SZP2" 0,
+    "XPN1" 0,
+    "XPN2" 0,
+    "YPN1" 0,
+    "YPN2" 0;
+   
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+h2{
+  color: rgb(255, 255, 255);
+   font-family: "Bitcount Grid Single Ink", system-ui;
+   font-optical-sizing: auto;
+   font-weight: 300;
+   font-style: normal;
+   font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0,
+    "SZP1" 0,
+    "SZP2" 0,
+    "XPN1" 0,
+    "XPN2" 0,
+    "YPN1" 0,
+    "YPN2" 0;
+  position: absolute;
+  right: 0; 
+  bottom: 0;
+  
+}
+
+#background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at 50% 50%, #000000, #000);
+}
+
+
+    .container {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+ body {
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+#background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}
+
+.pixel {
+ position: absolute;
+  pointer-events: none;
+  opacity: 0.9;
+  border-radius: 50%;   
+  will-change: transform;
+  box-shadow: 0 0 6px rgba(255,255,255,0.3);
+}
+
+
+    .container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+
+    .circle {
+      position: absolute;
+      background: transparent;
+      width: calc(var(--i) * 5.5vmin);
+      aspect-ratio: 1;
+      border-radius: 70%;
+      border: 3px solid rgb(255, 255, 255);
+      transform-style: preserve-3d;
+      transform: rotateX(70deg) translateZ(50px);
+      animation: animate 3s ease-in-out calc(var(--i) * 0.08s) infinite;
+      box-shadow: 0 0 30px rgb(124, 124, 124),
+                  inset 0 0 15px rgb(124, 124, 124);
+    }
+
+
+    @keyframes animate {
+      0%, 100% {
+        transform: rotateX(70deg) translateZ(50px) translateY(0);
+        filter: hue-rotate(0);
+      }
+
+      50% {
+        transform: rotateX(70deg) translateZ(50px) translateY(-50vmin);
+        filter: hue-rotate(360deg);
+      }
+    }
+   
